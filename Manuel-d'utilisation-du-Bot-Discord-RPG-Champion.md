@@ -1,4 +1,4 @@
-# Manuel d'utilisation du Bot Discord RPG Champion
+
 ## Introduction
 
 Bienvenue dans le guide d'utilisation du Bot Discord RPG Champion ! Ce bot est conçu pour ajouter une dimension ludique à vos serveurs Discord en vous permettant de créer et gérer des héros, de lancer des combats et bien plus encore. Ce guide vous expliquera comment interagir avec le bot, les commandes disponibles et comment personnaliser certaines fonctionnalités.
